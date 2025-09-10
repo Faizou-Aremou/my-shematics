@@ -1,0 +1,2 @@
+schematics blank my-schematics // create new schematics projects
+schematics blank tailwind-container // add new schematics to collection

@@ -1,0 +1,14 @@
+{
+  "$schema": "../node_modules/@angular-devkit/schematics/collection-schema.json",
+  "schematics": {
+    "my-shematics": {
+      "description": "A blank schematic.",
+      "factory": "./my-shematics/index#myShematics"
+    },
+    "tailwind-container": {
+      "description": "A blank schematic.",
+      "factory": "./tailwind-container/index#tailwindContainer",
+       "schema": "./tailwind-container/schema.json"
+    }
+  }
+}
